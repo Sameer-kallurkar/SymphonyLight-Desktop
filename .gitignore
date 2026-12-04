@@ -1,0 +1,44 @@
+# Build output
+bin/
+obj/
+publish/
+artifacts/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Build and test leftovers
+TestResults/
+*.trx
+*.coverage
+*.nupkg
+*.snupkg
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.cache
+*.log
+
+# Reverse-engineering / APK dumps
+_analysis/
+apktool/
+jadx*/
+*.apk
+*.apks
+*.xapk
+*.dex
+*.smali
+*.jar
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
